@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Owen Chen 👋
 
-<!--
-**ochen5/ochen5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Statistics Student at the University of Illinois Urbana-Champaign (UIUC)
 
-Here are some ideas to get you started:
+## About Me
+- Interested in Statistics, Data Science, and Computer Science.
+- Exploring programming and statistical computing.
+- Interested in using data and technology to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Java
+- Python
+- Statistics
+- Mathematics
+- Programming Fundamentals
+
+## Areas of Interest
+- Data Science
+- Statistical Modeling
+- Computer Science
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/owen-chen-499091334
