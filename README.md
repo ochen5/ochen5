@@ -1,23 +1,21 @@
 # Hi, I'm Owen Chen 👋
 
-🎓 Statistics Student at the University of Illinois Urbana-Champaign (UIUC)
+I'm a Statistics undergraduate at the University of Illinois Urbana-Champaign (UIUC), interested in data science, statistical modeling, and software development.
 
-## About Me
-- Interested in Statistics, Data Science, and Computer Science.
-- Exploring programming and statistical computing.
-- Interested in using data and technology to solve real-world problems.
+## Currently Exploring
 
-## Currently Learning
-- Java
-- Python
-- Statistics
-- Mathematics
-- Programming Fundamentals
+- Data analysis and visualization with Python
+- Statistical computing and machine learning fundamentals
+- Software development with Java
 
-## Areas of Interest
-- Data Science
-- Statistical Modeling
-- Computer Science
+## Languages & Tools
 
-## Connect With Me
-- LinkedIn: www.linkedin.com/in/owen-chen-499091334
+`Python` `Java` `pandas` `GitHub` `Microsoft Excel`
+
+## Beyond Coding
+
+I'm also interested in music, gaming, and distance running.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/owen-chen-499091334/)
